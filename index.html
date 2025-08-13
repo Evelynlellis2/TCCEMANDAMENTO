@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Estudante - Seu caminho para o ensino superior</title>
+    <meta name="description" content="Informações completas sobre PROUNI, SISU, ENEM e Provão Paulista para ingressar no ensino superior brasileiro.">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+    
+    <!-- Fixed Header -->
+    <header class="header" role="banner">
+        <nav class="nav-container" role="navigation" aria-label="Navegação principal">
+            <div class="nav-logo">
+                <a href="index.html" aria-label="Página inicial do Guia Estudante">
+                    <img src="assets/logo.svg" alt="Guia Estudante" class="logo">
+                </a>
+            </div>
+            
+            <button class="nav-toggle" aria-label="Abrir menu de navegação" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <ul class="nav-menu" role="menubar">
+                <li role="none"><a href="prouni.html" role="menuitem">PROUNI</a></li>
+                <li role="none"><a href="sisu.html" role="menuitem">SISU</a></li>
+                <li role="none"><a href="enem.html" role="menuitem">ENEM</a></li>
+                <li role="none"><a href="provao-paulista.html" role="menuitem">PROVÃO PAULISTA</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Hero Section -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-container">
+                <h1 id="hero-title" class="hero-title">
+                    Seu caminho para o <span class="highlight">ensino superior</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Todas as informações sobre PROUNI, SISU, ENEM e Provão Paulista em um só lugar. 
+                    Descubra as oportunidades para ingressar na universidade dos seus sonhos.
+                </p>
+                <a href="#programs" class="cta-button" aria-describedby="cta-description">
+                    Explorar Programas
+                </a>
+                <span id="cta-description" class="sr-only">Navegar para a seção de programas educacionais</span>
+            </div>
+        </section>
+
+        <!-- Programs Section -->
+        <section id="programs" class="programs" aria-labelledby="programs-title">
+            <div class="container">
+                <h2 id="programs-title" class="section-title">Programas de Acesso</h2>
+                <p class="section-subtitle">
+                    Conheça os principais programas que podem te ajudar a ingressar no ensino superior brasileiro
+                </p>
+                
+                <div class="programs-grid">
+                    <!-- PROUNI Card -->
+                    <article class="program-card" aria-labelledby="prouni-title">
+                        <div class="card-icon">
+                            <img src="assets/icons/prouni.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 id="prouni-title" class="card-title">PROUNI</h3>
+                        <p class="card-description">
+                            Programa Universidade para Todos oferece bolsas de estudo integrais e parciais 
+                            em instituições privadas de ensino superior.
+                        </p>
+                        <a href="prouni.html" class="card-button" aria-describedby="prouni-desc">
+                            Saiba mais
+                        </a>
+                        <span id="prouni-desc" class="sr-only">Mais informações sobre o PROUNI</span>
+                    </article>
+
+                    <!-- SISU Card -->
+                    <article class="program-card" aria-labelledby="sisu-title">
+                        <div class="card-icon">
+                            <img src="assets/icons/sisu.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 id="sisu-title" class="card-title">SISU</h3>
+                        <p class="card-description">
+                            Sistema de Seleção Unificada utiliza a nota do ENEM para acesso a vagas 
+                            em universidades públicas de todo o Brasil.
+                        </p>
+                        <a href="sisu.html" class="card-button" aria-describedby="sisu-desc">
+                            Saiba mais
+                        </a>
+                        <span id="sisu-desc" class="sr-only">Mais informações sobre o SISU</span>
+                    </article>
+
+                    <!-- ENEM Card -->
+                    <article class="program-card" aria-labelledby="enem-title">
+                        <div class="card-icon">
+                            <img src="assets/icons/enem.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 id="enem-title" class="card-title">ENEM</h3>
+                        <p class="card-description">
+                            Exame Nacional do Ensino Médio é a porta de entrada para diversos programas 
+                            de acesso ao ensino superior no país.
+                        </p>
+                        <a href="enem.html" class="card-button" aria-describedby="enem-desc">
+                            Saiba mais
+                        </a>
+                        <span id="enem-desc" class="sr-only">Mais informações sobre o ENEM</span>
+                    </article>
+
+                    <!-- Provão Paulista Card -->
+                    <article class="program-card" aria-labelledby="provao-title">
+                        <div class="card-icon">
+                            <img src="assets/icons/provao.svg" alt="" aria-hidden="true">
+                        </div>
+                        <h3 id="provao-title" class="card-title">PROVÃO PAULISTA</h3>
+                        <p class="card-description">
+                            Exame do Estado de São Paulo que oferece acesso a vagas em universidades 
+                            estaduais paulistas e bolsas em instituições privadas.
+                        </p>
+                        <a href="provao-paulista.html" class="card-button" aria-describedby="provao-desc">
+                            Saiba mais
+                        </a>
+                        <span id="provao-desc" class="sr-only">Mais informações sobre o Provão Paulista</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" aria-labelledby="about-title">
+            <div class="container">
+                <h2 id="about-title" class="section-title">Por que escolher o Guia Estudante?</h2>
+                <div class="about-grid">
+                    <div class="about-item">
+                        <h3>Informações Atualizadas</h3>
+                        <p>Mantemos todas as informações sempre atualizadas com base nos editais oficiais e comunicados dos órgãos responsáveis.</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>Conteúdo Completo</h3>
+                        <p>Desde os requisitos básicos até dicas avançadas de preparação, você encontra tudo que precisa em um só lugar.</p>
+                    </div>
+                    <div class="about-item">
+                        <h3>Navegação Simples</h3>
+                        <p>Interface intuitiva e acessível que facilita a busca pelas informações que você precisa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" role="contentinfo">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="assets/logo.svg" alt="Guia Estudante" class="footer-logo-img">
+                    <p class="footer-tagline">Seu caminho para o ensino superior</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Programas</h4>
+                        <ul>
+                            <li><a href="prouni.html">PROUNI</a></li>
+                            <li><a href="sisu.html">SISU</a></li>
+                            <li><a href="enem.html">ENEM</a></li>
+                            <li><a href="provao-paulista.html">Provão Paulista</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Links Úteis</h4>
+                        <ul>
+                            <li><a href="https://www.gov.br/mec" target="_blank" rel="noopener">MEC</a></li>
+                            <li><a href="https://www.inep.gov.br" target="_blank" rel="noopener">INEP</a></li>
+                            <li><a href="https://www.vunesp.com.br" target="_blank" rel="noopener">VUNESP</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h4>Contato</h4>
+                        <p>Email: contato@guiaestudante.com.br</p>
+                        <p>Atendimento: Segunda a Sexta, 8h às 18h</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Guia Estudante. Todos os direitos reservados.</p>
+                <p>Desenvolvido com acessibilidade e responsividade.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>

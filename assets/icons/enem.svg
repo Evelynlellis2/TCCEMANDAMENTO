@@ -1,0 +1,32 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Exam paper/document -->
+  <rect x="10" y="6" width="28" height="36" rx="2" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+  
+  <!-- Header line -->
+  <rect x="14" y="12" width="20" height="2" fill="#1e40af"/>
+  
+  <!-- Multiple choice bubbles -->
+  <circle cx="16" cy="18" r="2" fill="#e5e7eb"/>
+  <circle cx="22" cy="18" r="2" fill="#e5e7eb"/>
+  <circle cx="28" cy="18" r="2" fill="#1e40af"/>
+  <circle cx="34" cy="18" r="2" fill="#e5e7eb"/>
+  
+  <circle cx="16" cy="24" r="2" fill="#1e40af"/>
+  <circle cx="22" cy="24" r="2" fill="#e5e7eb"/>
+  <circle cx="28" cy="24" r="2" fill="#e5e7eb"/>
+  <circle cx="34" cy="24" r="2" fill="#e5e7eb"/>
+  
+  <circle cx="16" cy="30" r="2" fill="#e5e7eb"/>
+  <circle cx="22" cy="30" r="2" fill="#e5e7eb"/>
+  <circle cx="28" cy="30" r="2" fill="#e5e7eb"/>
+  <circle cx="34" cy="30" r="2" fill="#1e40af"/>
+  
+  <!-- Pencil -->
+  <rect x="40" y="10" width="2" height="12" fill="#fbbf24" transform="rotate(45 41 16)"/>
+  <polygon points="42,8 44,10 43,11 41,9" fill="#374151"/>
+  
+  <!-- Clock indicating time -->
+  <circle cx="8" cy="38" r="6" fill="#3b82f6" opacity="0.2"/>
+  <circle cx="8" cy="38" r="4" stroke="#1e40af" stroke-width="1.5" fill="none"/>
+  <path d="M8 36L8 38L9.5 39.5" stroke="#1e40af" stroke-width="1" fill="none"/>
+</svg>

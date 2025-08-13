@@ -1,0 +1,27 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- São Paulo state outline (simplified) -->
+  <path d="M8 20C8 16 12 12 16 12C20 12 24 14 28 16C32 18 36 18 38 22C40 26 38 30 36 32C34 34 30 36 26 36C22 36 18 34 16 32C14 30 12 28 10 26C8 24 8 22 8 20Z" fill="#1e40af" opacity="0.1"/>
+  <path d="M8 20C8 16 12 12 16 12C20 12 24 14 28 16C32 18 36 18 38 22C40 26 38 30 36 32C34 34 30 36 26 36C22 36 18 34 16 32C14 30 12 28 10 26C8 24 8 22 8 20Z" stroke="#1e40af" stroke-width="2" fill="none"/>
+  
+  <!-- University symbols within the state -->
+  <circle cx="20" cy="22" r="2" fill="#1e40af"/>
+  <circle cx="28" cy="26" r="2" fill="#1e40af"/>
+  <circle cx="24" cy="30" r="2" fill="#1e40af"/>
+  
+  <!-- Lines connecting universities -->
+  <path d="M20 22L28 26L24 30" stroke="#3b82f6" stroke-width="1" fill="none"/>
+  
+  <!-- Graduation cap -->
+  <path d="M24 16L18 19L24 22L30 19L24 16Z" fill="#1e40af"/>
+  <path d="M21 20V25C21 26.5 22.5 28 24 28C25.5 28 27 26.5 27 25V20" stroke="#1e40af" stroke-width="1.5" fill="none"/>
+  
+  <!-- Medal/award symbol -->
+  <circle cx="38" cy="10" r="4" fill="#fbbf24"/>
+  <circle cx="38" cy="10" r="2" fill="#f59e0b"/>
+  <rect x="36" y="14" width="4" height="6" fill="#ef4444"/>
+  
+  <!-- Book/knowledge symbol -->
+  <rect x="6" y="38" width="8" height="6" fill="#1e40af"/>
+  <path d="M6 41L14 41" stroke="#ffffff" stroke-width="1"/>
+  <path d="M6 43L12 43" stroke="#ffffff" stroke-width="1"/>
+</svg>
